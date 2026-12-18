@@ -49,10 +49,10 @@
       "titulo": "Economía plateada en bolivia",
       "tipo": "pdf",
       "descripcion": "Análisis de la situación financiera en América Latina en base a datos del Banco Mundial",
-      "miniatura": "assets/img/recursos/thumb-pdf-2.jpeg",
+      "miniatura": "assets/img/recursos/thumb-pdf-2.jpg",
       "url": "assets/pdfs/economia-plateada-bolivia.pdf",
       "size": "xl",
-      "slug": "informe-inclusion-financiera-latam"
+      "slug": "economia-plateada-bolivia"
     }  
 
 ]
